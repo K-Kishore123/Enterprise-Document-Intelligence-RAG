@@ -1,0 +1,1 @@
+Place PDF and UTF-8 TXT documents in this directory, then run `python -m src.ingest --input-dir data/documents`. Do not commit confidential or personal documents. The directory contents are ignored by Git except this instruction file.
